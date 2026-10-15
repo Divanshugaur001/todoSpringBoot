@@ -1,0 +1,52 @@
+
+# Maven
+target/
+.mvn/wrapper/maven-wrapper.jar
+dependency-reduced-pom.xml
+
+# IDE - IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# IDE - Eclipse / Spring Tool Suite
+.classpath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+logs/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local configuration containing credentials
+application-local.properties
+application-dev.properties
+
+# Build output
+build/
+
+# Frontend dependencies and generated files
+node_modules/
+dist/
+coverage/
+
+# Frontend local environment files
+todo-frontend/.env
+todo-frontend/.env.*
+!todo-frontend/.env.example
+
